@@ -5,9 +5,9 @@
 # Complete Story-Board
 - ![Complete Story-Board](https://lh3.googleusercontent.com/v-dDiucalmJIoCVCBT0EiyeYhQ-AYOgoPAI4SWZtlkrJnXGZhBPx24mmIYmzoDOR_GRoeFtOKhgb75c=w1366-h646-rw)
 
-----------------------------------------------------------------------------------------------
-
+<br><br>
 # Individual Pages
+<br><br>
 
 > ## Home Page
   - ![Home Page](https://lh5.googleusercontent.com/nwqMePmawYhEMpD51jmbYZGDpt5-NvH3mNeZAXCjaFxnkQw58QTCHqXtteFlLT1qTE9W1m_P6F4SZJY=w1366-h646-rw)
