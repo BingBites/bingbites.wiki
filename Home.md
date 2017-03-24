@@ -1,7 +1,7 @@
 # Welcome to the BingBites!
 
 ## Mockups of Flow diagrams for Story-Board of BingBites.
-
+<br><br>
 # Complete Story-Board
 - ![Complete Story-Board](https://lh3.googleusercontent.com/v-dDiucalmJIoCVCBT0EiyeYhQ-AYOgoPAI4SWZtlkrJnXGZhBPx24mmIYmzoDOR_GRoeFtOKhgb75c=w1366-h646-rw)
 
