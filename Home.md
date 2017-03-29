@@ -12,45 +12,45 @@
 <br>
 
 > ## Home Page
-  - ![Home Page](https://drive.google.com/open?id=0BxwbAdi_j_mBM0xZT3ZNRGJpTms)
+  - [Home Page](https://drive.google.com/open?id=0BxwbAdi_j_mBM0xZT3ZNRGJpTms)
 <br>
 
 > ## Sign In
-  - ![Sign In](https://drive.google.com/open?id=0BxwbAdi_j_mBWnJJeURIMTlBLUU)
+  - [Sign In](https://drive.google.com/open?id=0BxwbAdi_j_mBWnJJeURIMTlBLUU)
 
 <br>
 
 > ## Sign Up
-  - ![Sign Up](https://lh3.googleusercontent.com/ppAURfBQeDPrWvhhg24CNM8oY7iEZX797KpLREETBHOQr3MLt3240NVyb9h5KRNvS5Pb_01m1qYtUd4=w1366-h646-rw)
+  - [Sign Up](https://drive.google.com/open?id=0BxwbAdi_j_mBTTdwSTY4bV9KLW8)
 
 <br>
 
 > ## Eateries Listing
-  - ![Eateries Listing](https://lh5.googleusercontent.com/orY91H5U3GvkhHRMPy6kLTHWjUM5D4n9xXfopVOq_akDLCFHjx9ZHfzBKj95V2VStVlxuMccuomh6ng=w1366-h646-rw)
+  - [Eateries Listing](https://drive.google.com/open?id=0BxwbAdi_j_mBS1k1a0V4bVlvOGc)
 
 <br>
 
 > ## Place Details Page
-  - ![Place Details Page](https://lh4.googleusercontent.com/ylHWOszmdsZQyhqb6wVjt2w8OWpoAo87d5pawqJgg6GCelQnRzHKPHfaj3AS6SCvW1oUDM-wfv4cQLM=w1366-h646-rw)
+  - [Place Details Page](https://drive.google.com/open?id=0BxwbAdi_j_mBdUhNazhaWTM3c1E)
 
 <br>
 
 > ## Sub Menu Details Page
-  - ![Sub Menu Details Page](https://lh5.googleusercontent.com/MkGtNLOyq1llsTriBHQIE8IZfRsxhI2bUJjUhBWpg5XcN_BOATywIsQS-Fk57VgVtWqVfCc2F1zNywc=w1366-h646-rw)
+  - [Sub Menu Details Page](https://drive.google.com/open?id=0BxwbAdi_j_mBd3l3dFl3dmh4WlU)
 
 <br>
 
 > ## Create Place
-  - ![Create Place](https://lh6.googleusercontent.com/WTUMKvwNNsTmRkie7Kcb4ONODMvNVfoib0cxYd9Ol-jmoI6psbFNIG6Cfd97I6E0Uf6NTWxTyRfd5FY=w1366-h646-rw)
+  - [Create Place](https://drive.google.com/open?id=0BxwbAdi_j_mBTWl3NHctV2wtMWc)
 
 <br>
 
 > ## Eateries Admin Interface
-  - ![Eateries Admin Interface](https://lh3.googleusercontent.com/g-AKn62khTRhUkThM4nOBWb6aITAjOJBENESh9Z6civWsloW4jYo7d1JDL9gRIstyTP0W9HldM1wM8I=w1366-h646-rw)
+  - [Eateries Admin Interface](https://drive.google.com/open?id=0BxwbAdi_j_mBTmFodmFMSFFOc2s)
 
 <br>
 
 > ## Super Admin Interface
-  - ![Super Admin Interface](https://lh6.googleusercontent.com/j1bQ4FC_vJ-Yk8pb1E4fUWONsufynBLGkbkbmAmhrDI52wCtNJTeLxgBLs23uUAHl7Zw3B_bCT9jJ3k=w1366-h646-rw)
+  - [Super Admin Interface](https://drive.google.com/open?id=0BxwbAdi_j_mBX3M4MHBRMUdjZDA)
 
 
