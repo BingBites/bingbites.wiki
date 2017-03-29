@@ -3,7 +3,7 @@
 ## Mockups of Flow diagrams for Story-Board of BingBites.
 
 # Complete Story-Board
-- ![Complete Story-Board](https://lh3.googleusercontent.com/v-dDiucalmJIoCVCBT0EiyeYhQ-AYOgoPAI4SWZtlkrJnXGZhBPx24mmIYmzoDOR_GRoeFtOKhgb75c=w1366-h646-rw)
+- ![Complete Story-Board](https://drive.google.com/open?id=0BxwbAdi_j_mBRWIwaklVWkdoT00)
 
 <br>
 
@@ -12,11 +12,11 @@
 <br>
 
 > ## Home Page
-  - ![Home Page](https://lh5.googleusercontent.com/nwqMePmawYhEMpD51jmbYZGDpt5-NvH3mNeZAXCjaFxnkQw58QTCHqXtteFlLT1qTE9W1m_P6F4SZJY=w1366-h646-rw)
+  - ![Home Page](https://drive.google.com/open?id=0BxwbAdi_j_mBM0xZT3ZNRGJpTms)
 <br>
 
 > ## Sign In
-  - ![Sign In](https://lh5.googleusercontent.com/-b5vmfayv6O2_bKZpIjDe7W3W3g6DDK2XJYQq_uUlwAmG0BzbuhfTFvQhw3kSERcA5rD4lOrlinr5og=w1366-h646-rw)
+  - ![Sign In](https://drive.google.com/open?id=0BxwbAdi_j_mBWnJJeURIMTlBLUU)
 
 <br>
 
