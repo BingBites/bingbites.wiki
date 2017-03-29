@@ -3,7 +3,7 @@
 ## Mockups of Flow diagrams for Story-Board of BingBites.
 
 # Complete Story-Board
-- ![Complete Story-Board](https://drive.google.com/open?id=0BxwbAdi_j_mBRWIwaklVWkdoT00)
+- [Complete Story-Board](https://drive.google.com/open?id=0BxwbAdi_j_mBRWIwaklVWkdoT00)
 
 <br>
 
